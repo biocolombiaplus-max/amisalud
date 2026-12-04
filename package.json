@@ -1,0 +1,8 @@
+{
+  "name": "especialidades-medicas-amisalud",
+  "private": true,
+  "description": "Sitio web del Especialidades Médicas Amisalud",
+  "dependencies": {
+    "@vercel/blob": "2.8.2"
+  }
+}
